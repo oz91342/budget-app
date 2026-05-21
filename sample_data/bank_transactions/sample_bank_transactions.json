@@ -1,0 +1,2324 @@
+[
+  {
+    "date": "2025-11-19T00:00:00.000Z",
+    "processedDate": "2025-11-19T00:00:00.000Z",
+    "description": "הפקדה",
+    "memo": "קרן השתלמות",
+    "identifier": "444207",
+    "chargedAmount": -1005.99,
+    "balance": 23994.01
+  },
+  {
+    "date": "2025-11-22T00:00:00.000Z",
+    "processedDate": "2025-11-22T00:00:00.000Z",
+    "description": "משכנתא",
+    "memo": "בנק הפועלים",
+    "identifier": "984642",
+    "chargedAmount": -3413.61,
+    "balance": 20580.4
+  },
+  {
+    "date": "2025-11-22T00:00:00.000Z",
+    "processedDate": "2025-11-22T00:00:00.000Z",
+    "description": "ישראכרט",
+    "memo": "תשלום חודשי",
+    "identifier": "373903",
+    "chargedAmount": -620.94,
+    "balance": 19959.46
+  },
+  {
+    "date": "2025-11-24T00:00:00.000Z",
+    "processedDate": "2025-11-24T00:00:00.000Z",
+    "description": "קצבת ילדים",
+    "memo": "ביטוח לאומי",
+    "identifier": "863934",
+    "chargedAmount": 15000,
+    "balance": 34959.46
+  },
+  {
+    "date": "2025-11-24T00:00:00.000Z",
+    "processedDate": "2025-11-24T00:00:00.000Z",
+    "description": "משכנתא",
+    "memo": "בנק הפועלים",
+    "identifier": "636265",
+    "chargedAmount": -3050.73,
+    "balance": 31908.73
+  },
+  {
+    "date": "2025-11-26T00:00:00.000Z",
+    "processedDate": "2025-11-26T00:00:00.000Z",
+    "description": "הפקדה",
+    "memo": "קרן השתלמות",
+    "identifier": "645175",
+    "chargedAmount": -2208.48,
+    "balance": 29700.25
+  },
+  {
+    "date": "2025-11-27T00:00:00.000Z",
+    "processedDate": "2025-11-27T00:00:00.000Z",
+    "description": "הפקדה",
+    "memo": "קרן השתלמות",
+    "identifier": "306606",
+    "chargedAmount": -3698.34,
+    "balance": 26001.91
+  },
+  {
+    "date": "2025-11-27T00:00:00.000Z",
+    "processedDate": "2025-11-27T00:00:00.000Z",
+    "description": "ישראכרט",
+    "memo": "תשלום חודשי",
+    "identifier": "446239",
+    "chargedAmount": -4746.93,
+    "balance": 21254.98
+  },
+  {
+    "date": "2025-11-27T00:00:00.000Z",
+    "processedDate": "2025-11-27T00:00:00.000Z",
+    "description": "הפקדה",
+    "memo": "קרן השתלמות",
+    "identifier": "854717",
+    "chargedAmount": -4247.68,
+    "balance": 17007.3
+  },
+  {
+    "date": "2025-11-28T00:00:00.000Z",
+    "processedDate": "2025-11-28T00:00:00.000Z",
+    "description": "משכנתא",
+    "memo": "בנק הפועלים",
+    "identifier": "831076",
+    "chargedAmount": -1664.61,
+    "balance": 15342.69
+  },
+  {
+    "date": "2025-11-28T00:00:00.000Z",
+    "processedDate": "2025-11-28T00:00:00.000Z",
+    "description": "כאל",
+    "memo": "תשלום חודשי",
+    "identifier": "797229",
+    "chargedAmount": -999.61,
+    "balance": 14343.08
+  },
+  {
+    "date": "2025-11-28T00:00:00.000Z",
+    "processedDate": "2025-11-28T00:00:00.000Z",
+    "description": "הפקדה",
+    "memo": "קרן השתלמות",
+    "identifier": "282480",
+    "chargedAmount": -3753.27,
+    "balance": 10589.81
+  },
+  {
+    "date": "2025-11-29T00:00:00.000Z",
+    "processedDate": "2025-11-29T00:00:00.000Z",
+    "description": "ישראכרט",
+    "memo": "תשלום חודשי",
+    "identifier": "320392",
+    "chargedAmount": -1554.18,
+    "balance": 9035.63
+  },
+  {
+    "date": "2025-11-29T00:00:00.000Z",
+    "processedDate": "2025-11-29T00:00:00.000Z",
+    "description": "העברה",
+    "memo": "שכר דירה",
+    "identifier": "437902",
+    "chargedAmount": -3052.97,
+    "balance": 5982.66
+  },
+  {
+    "date": "2025-11-30T00:00:00.000Z",
+    "processedDate": "2025-11-30T00:00:00.000Z",
+    "description": "העברה",
+    "memo": "שכר דירה",
+    "identifier": "934692",
+    "chargedAmount": -2392.27,
+    "balance": 3590.39
+  },
+  {
+    "date": "2025-11-30T00:00:00.000Z",
+    "processedDate": "2025-11-30T00:00:00.000Z",
+    "description": "הפקדה",
+    "memo": "קרן השתלמות",
+    "identifier": "640490",
+    "chargedAmount": -469.74,
+    "balance": 3120.65
+  },
+  {
+    "date": "2025-12-01T00:00:00.000Z",
+    "processedDate": "2025-12-01T00:00:00.000Z",
+    "description": "כאל",
+    "memo": "תשלום חודשי",
+    "identifier": "335552",
+    "chargedAmount": -3380.34,
+    "balance": -259.69
+  },
+  {
+    "date": "2025-12-01T00:00:00.000Z",
+    "processedDate": "2025-12-01T00:00:00.000Z",
+    "description": "כאל",
+    "memo": "תשלום חודשי",
+    "identifier": "356736",
+    "chargedAmount": -170.91,
+    "balance": -430.6
+  },
+  {
+    "date": "2025-12-01T00:00:00.000Z",
+    "processedDate": "2025-12-01T00:00:00.000Z",
+    "description": "העברה",
+    "memo": "שכר דירה",
+    "identifier": "176365",
+    "chargedAmount": -4256.2,
+    "balance": -4686.8
+  },
+  {
+    "date": "2025-12-02T00:00:00.000Z",
+    "processedDate": "2025-12-02T00:00:00.000Z",
+    "description": "הפקדה",
+    "memo": "קרן השתלמות",
+    "identifier": "618392",
+    "chargedAmount": -3496.95,
+    "balance": -8183.75
+  },
+  {
+    "date": "2025-12-02T00:00:00.000Z",
+    "processedDate": "2025-12-02T00:00:00.000Z",
+    "description": "כאל",
+    "memo": "תשלום חודשי",
+    "identifier": "105814",
+    "chargedAmount": -3297.49,
+    "balance": -11481.24
+  },
+  {
+    "date": "2025-12-02T00:00:00.000Z",
+    "processedDate": "2025-12-02T00:00:00.000Z",
+    "description": "ישראכרט",
+    "memo": "תשלום חודשי",
+    "identifier": "329471",
+    "chargedAmount": -3903.18,
+    "balance": -15384.42
+  },
+  {
+    "date": "2025-12-04T00:00:00.000Z",
+    "processedDate": "2025-12-04T00:00:00.000Z",
+    "description": "העברה",
+    "memo": "שכר דירה",
+    "identifier": "989545",
+    "chargedAmount": -1283.53,
+    "balance": -16667.95
+  },
+  {
+    "date": "2025-12-04T00:00:00.000Z",
+    "processedDate": "2025-12-04T00:00:00.000Z",
+    "description": "העברה",
+    "memo": "ביט מיעקב",
+    "identifier": "800005",
+    "chargedAmount": 500,
+    "balance": -16167.95
+  },
+  {
+    "date": "2025-12-04T00:00:00.000Z",
+    "processedDate": "2025-12-04T00:00:00.000Z",
+    "description": "העברה",
+    "memo": "שכר דירה",
+    "identifier": "891937",
+    "chargedAmount": -2997.49,
+    "balance": -19165.44
+  },
+  {
+    "date": "2025-12-05T00:00:00.000Z",
+    "processedDate": "2025-12-05T00:00:00.000Z",
+    "description": "העברה",
+    "memo": "שכר דירה",
+    "identifier": "674485",
+    "chargedAmount": -2162.37,
+    "balance": -21327.81
+  },
+  {
+    "date": "2025-12-05T00:00:00.000Z",
+    "processedDate": "2025-12-05T00:00:00.000Z",
+    "description": "כאל",
+    "memo": "תשלום חודשי",
+    "identifier": "597732",
+    "chargedAmount": -3731.09,
+    "balance": -25058.9
+  },
+  {
+    "date": "2025-12-05T00:00:00.000Z",
+    "processedDate": "2025-12-05T00:00:00.000Z",
+    "description": "כאל",
+    "memo": "תשלום חודשי",
+    "identifier": "390782",
+    "chargedAmount": -4207.32,
+    "balance": -29266.22
+  },
+  {
+    "date": "2025-12-06T00:00:00.000Z",
+    "processedDate": "2025-12-06T00:00:00.000Z",
+    "description": "כאל",
+    "memo": "תשלום חודשי",
+    "identifier": "181247",
+    "chargedAmount": -1409.26,
+    "balance": -30675.48
+  },
+  {
+    "date": "2025-12-06T00:00:00.000Z",
+    "processedDate": "2025-12-06T00:00:00.000Z",
+    "description": "כאל",
+    "memo": "תשלום חודשי",
+    "identifier": "435239",
+    "chargedAmount": -1394.99,
+    "balance": -32070.47
+  },
+  {
+    "date": "2025-12-06T00:00:00.000Z",
+    "processedDate": "2025-12-06T00:00:00.000Z",
+    "description": "ישראכרט",
+    "memo": "תשלום חודשי",
+    "identifier": "342495",
+    "chargedAmount": -734.95,
+    "balance": -32805.42
+  },
+  {
+    "date": "2025-12-10T00:00:00.000Z",
+    "processedDate": "2025-12-10T00:00:00.000Z",
+    "description": "משכנתא",
+    "memo": "בנק הפועלים",
+    "identifier": "973349",
+    "chargedAmount": -358.22,
+    "balance": -33163.64
+  },
+  {
+    "date": "2025-12-10T00:00:00.000Z",
+    "processedDate": "2025-12-10T00:00:00.000Z",
+    "description": "העברה",
+    "memo": "שכר דירה",
+    "identifier": "120480",
+    "chargedAmount": -4733.01,
+    "balance": -37896.65
+  },
+  {
+    "date": "2025-12-11T00:00:00.000Z",
+    "processedDate": "2025-12-11T00:00:00.000Z",
+    "description": "ישראכרט",
+    "memo": "תשלום חודשי",
+    "identifier": "413118",
+    "chargedAmount": -4716.57,
+    "balance": -42613.22
+  },
+  {
+    "date": "2025-12-11T00:00:00.000Z",
+    "processedDate": "2025-12-11T00:00:00.000Z",
+    "description": "משכנתא",
+    "memo": "בנק הפועלים",
+    "identifier": "870319",
+    "chargedAmount": -2714.19,
+    "balance": -45327.41
+  },
+  {
+    "date": "2025-12-11T00:00:00.000Z",
+    "processedDate": "2025-12-11T00:00:00.000Z",
+    "description": "העברה",
+    "memo": "שכר דירה",
+    "identifier": "611945",
+    "chargedAmount": -4494.17,
+    "balance": -49821.58
+  },
+  {
+    "date": "2025-12-13T00:00:00.000Z",
+    "processedDate": "2025-12-13T00:00:00.000Z",
+    "description": "הפקדה",
+    "memo": "קרן השתלמות",
+    "identifier": "523956",
+    "chargedAmount": -3411.75,
+    "balance": -53233.33
+  },
+  {
+    "date": "2025-12-14T00:00:00.000Z",
+    "processedDate": "2025-12-14T00:00:00.000Z",
+    "description": "העברה",
+    "memo": "שכר דירה",
+    "identifier": "513160",
+    "chargedAmount": -2693.91,
+    "balance": -55927.24
+  },
+  {
+    "date": "2025-12-14T00:00:00.000Z",
+    "processedDate": "2025-12-14T00:00:00.000Z",
+    "description": "הפקדה",
+    "memo": "קרן השתלמות",
+    "identifier": "773971",
+    "chargedAmount": -184.16,
+    "balance": -56111.4
+  },
+  {
+    "date": "2025-12-15T00:00:00.000Z",
+    "processedDate": "2025-12-15T00:00:00.000Z",
+    "description": "הוראת קבע",
+    "memo": "ועד בית",
+    "identifier": "321941",
+    "chargedAmount": -1926.56,
+    "balance": -58037.96
+  },
+  {
+    "date": "2025-12-15T00:00:00.000Z",
+    "processedDate": "2025-12-15T00:00:00.000Z",
+    "description": "הוראת קבע",
+    "memo": "ועד בית",
+    "identifier": "497542",
+    "chargedAmount": -3818.09,
+    "balance": -61856.05
+  },
+  {
+    "date": "2025-12-17T00:00:00.000Z",
+    "processedDate": "2025-12-17T00:00:00.000Z",
+    "description": "ישראכרט",
+    "memo": "תשלום חודשי",
+    "identifier": "885408",
+    "chargedAmount": -2378.02,
+    "balance": -64234.07
+  },
+  {
+    "date": "2025-12-17T00:00:00.000Z",
+    "processedDate": "2025-12-17T00:00:00.000Z",
+    "description": "הוראת קבע",
+    "memo": "ועד בית",
+    "identifier": "171951",
+    "chargedAmount": -1159.9,
+    "balance": -65393.97
+  },
+  {
+    "date": "2025-12-18T00:00:00.000Z",
+    "processedDate": "2025-12-18T00:00:00.000Z",
+    "description": "משכורת",
+    "memo": "חברת היי-טק בע\"מ",
+    "identifier": "309044",
+    "chargedAmount": 12000,
+    "balance": -53393.97
+  },
+  {
+    "date": "2025-12-18T00:00:00.000Z",
+    "processedDate": "2025-12-18T00:00:00.000Z",
+    "description": "העברה",
+    "memo": "שכר דירה",
+    "identifier": "232352",
+    "chargedAmount": -804.29,
+    "balance": -54198.26
+  },
+  {
+    "date": "2025-12-18T00:00:00.000Z",
+    "processedDate": "2025-12-18T00:00:00.000Z",
+    "description": "ישראכרט",
+    "memo": "תשלום חודשי",
+    "identifier": "328552",
+    "chargedAmount": -2841.65,
+    "balance": -57039.91
+  },
+  {
+    "date": "2025-12-19T00:00:00.000Z",
+    "processedDate": "2025-12-19T00:00:00.000Z",
+    "description": "כאל",
+    "memo": "תשלום חודשי",
+    "identifier": "884256",
+    "chargedAmount": -3049.17,
+    "balance": -60089.08
+  },
+  {
+    "date": "2025-12-19T00:00:00.000Z",
+    "processedDate": "2025-12-19T00:00:00.000Z",
+    "description": "כאל",
+    "memo": "תשלום חודשי",
+    "identifier": "213349",
+    "chargedAmount": -4825.37,
+    "balance": -64914.45
+  },
+  {
+    "date": "2025-12-20T00:00:00.000Z",
+    "processedDate": "2025-12-20T00:00:00.000Z",
+    "description": "משכנתא",
+    "memo": "בנק הפועלים",
+    "identifier": "849747",
+    "chargedAmount": -2013.44,
+    "balance": -66927.89
+  },
+  {
+    "date": "2025-12-20T00:00:00.000Z",
+    "processedDate": "2025-12-20T00:00:00.000Z",
+    "description": "העברה",
+    "memo": "שכר דירה",
+    "identifier": "757711",
+    "chargedAmount": -3468.54,
+    "balance": -70396.43
+  },
+  {
+    "date": "2025-12-22T00:00:00.000Z",
+    "processedDate": "2025-12-22T00:00:00.000Z",
+    "description": "העברה",
+    "memo": "שכר דירה",
+    "identifier": "934904",
+    "chargedAmount": -4037.36,
+    "balance": -74433.79
+  },
+  {
+    "date": "2025-12-22T00:00:00.000Z",
+    "processedDate": "2025-12-22T00:00:00.000Z",
+    "description": "ישראכרט",
+    "memo": "תשלום חודשי",
+    "identifier": "549186",
+    "chargedAmount": -1768.66,
+    "balance": -76202.45
+  },
+  {
+    "date": "2025-12-23T00:00:00.000Z",
+    "processedDate": "2025-12-23T00:00:00.000Z",
+    "description": "הוראת קבע",
+    "memo": "ועד בית",
+    "identifier": "540463",
+    "chargedAmount": -112.63,
+    "balance": -76315.08
+  },
+  {
+    "date": "2025-12-24T00:00:00.000Z",
+    "processedDate": "2025-12-24T00:00:00.000Z",
+    "description": "הוראת קבע",
+    "memo": "ועד בית",
+    "identifier": "968962",
+    "chargedAmount": -3196.15,
+    "balance": -79511.23
+  },
+  {
+    "date": "2025-12-25T00:00:00.000Z",
+    "processedDate": "2025-12-25T00:00:00.000Z",
+    "description": "הפקדה",
+    "memo": "קרן השתלמות",
+    "identifier": "782054",
+    "chargedAmount": -2632.65,
+    "balance": -82143.88
+  },
+  {
+    "date": "2025-12-27T00:00:00.000Z",
+    "processedDate": "2025-12-27T00:00:00.000Z",
+    "description": "משכנתא",
+    "memo": "בנק הפועלים",
+    "identifier": "866536",
+    "chargedAmount": -2206.09,
+    "balance": -84349.97
+  },
+  {
+    "date": "2025-12-27T00:00:00.000Z",
+    "processedDate": "2025-12-27T00:00:00.000Z",
+    "description": "הוראת קבע",
+    "memo": "ועד בית",
+    "identifier": "971084",
+    "chargedAmount": -4265.98,
+    "balance": -88615.95
+  },
+  {
+    "date": "2025-12-27T00:00:00.000Z",
+    "processedDate": "2025-12-27T00:00:00.000Z",
+    "description": "הוראת קבע",
+    "memo": "ועד בית",
+    "identifier": "355709",
+    "chargedAmount": -4414.07,
+    "balance": -93030.02
+  },
+  {
+    "date": "2025-12-28T00:00:00.000Z",
+    "processedDate": "2025-12-28T00:00:00.000Z",
+    "description": "משכנתא",
+    "memo": "בנק הפועלים",
+    "identifier": "618317",
+    "chargedAmount": -1715.16,
+    "balance": -94745.18
+  },
+  {
+    "date": "2025-12-28T00:00:00.000Z",
+    "processedDate": "2025-12-28T00:00:00.000Z",
+    "description": "כאל",
+    "memo": "תשלום חודשי",
+    "identifier": "472060",
+    "chargedAmount": -2463.37,
+    "balance": -97208.55
+  },
+  {
+    "date": "2025-12-28T00:00:00.000Z",
+    "processedDate": "2025-12-28T00:00:00.000Z",
+    "description": "הוראת קבע",
+    "memo": "ועד בית",
+    "identifier": "725113",
+    "chargedAmount": -1434.31,
+    "balance": -98642.86
+  },
+  {
+    "date": "2025-12-29T00:00:00.000Z",
+    "processedDate": "2025-12-29T00:00:00.000Z",
+    "description": "העברה",
+    "memo": "שכר דירה",
+    "identifier": "189771",
+    "chargedAmount": -4742.91,
+    "balance": -103385.77
+  },
+  {
+    "date": "2025-12-29T00:00:00.000Z",
+    "processedDate": "2025-12-29T00:00:00.000Z",
+    "description": "משכנתא",
+    "memo": "בנק הפועלים",
+    "identifier": "894993",
+    "chargedAmount": -2468.46,
+    "balance": -105854.23
+  },
+  {
+    "date": "2025-12-31T00:00:00.000Z",
+    "processedDate": "2025-12-31T00:00:00.000Z",
+    "description": "ישראכרט",
+    "memo": "תשלום חודשי",
+    "identifier": "332360",
+    "chargedAmount": -510.61,
+    "balance": -106364.84
+  },
+  {
+    "date": "2025-12-31T00:00:00.000Z",
+    "processedDate": "2025-12-31T00:00:00.000Z",
+    "description": "כאל",
+    "memo": "תשלום חודשי",
+    "identifier": "709805",
+    "chargedAmount": -1565.72,
+    "balance": -107930.56
+  },
+  {
+    "date": "2025-12-31T00:00:00.000Z",
+    "processedDate": "2025-12-31T00:00:00.000Z",
+    "description": "העברה",
+    "memo": "שכר דירה",
+    "identifier": "546173",
+    "chargedAmount": -2678.06,
+    "balance": -110608.62
+  },
+  {
+    "date": "2026-01-01T00:00:00.000Z",
+    "processedDate": "2026-01-01T00:00:00.000Z",
+    "description": "הפקדה",
+    "memo": "קרן השתלמות",
+    "identifier": "421517",
+    "chargedAmount": -2296.04,
+    "balance": -112904.66
+  },
+  {
+    "date": "2026-01-01T00:00:00.000Z",
+    "processedDate": "2026-01-01T00:00:00.000Z",
+    "description": "ישראכרט",
+    "memo": "תשלום חודשי",
+    "identifier": "430876",
+    "chargedAmount": -3620.36,
+    "balance": -116525.02
+  },
+  {
+    "date": "2026-01-01T00:00:00.000Z",
+    "processedDate": "2026-01-01T00:00:00.000Z",
+    "description": "העברה",
+    "memo": "ביט מיעקב",
+    "identifier": "326895",
+    "chargedAmount": 12000,
+    "balance": -104525.02
+  },
+  {
+    "date": "2026-01-02T00:00:00.000Z",
+    "processedDate": "2026-01-02T00:00:00.000Z",
+    "description": "העברה",
+    "memo": "שכר דירה",
+    "identifier": "205409",
+    "chargedAmount": -3004.11,
+    "balance": -107529.13
+  },
+  {
+    "date": "2026-01-02T00:00:00.000Z",
+    "processedDate": "2026-01-02T00:00:00.000Z",
+    "description": "הוראת קבע",
+    "memo": "ועד בית",
+    "identifier": "288158",
+    "chargedAmount": -1176.04,
+    "balance": -108705.17
+  },
+  {
+    "date": "2026-01-04T00:00:00.000Z",
+    "processedDate": "2026-01-04T00:00:00.000Z",
+    "description": "ישראכרט",
+    "memo": "תשלום חודשי",
+    "identifier": "831295",
+    "chargedAmount": -2789.13,
+    "balance": -111494.3
+  },
+  {
+    "date": "2026-01-05T00:00:00.000Z",
+    "processedDate": "2026-01-05T00:00:00.000Z",
+    "description": "משכנתא",
+    "memo": "בנק הפועלים",
+    "identifier": "112861",
+    "chargedAmount": -557.81,
+    "balance": -112052.11
+  },
+  {
+    "date": "2026-01-05T00:00:00.000Z",
+    "processedDate": "2026-01-05T00:00:00.000Z",
+    "description": "משכנתא",
+    "memo": "בנק הפועלים",
+    "identifier": "457256",
+    "chargedAmount": -2419.64,
+    "balance": -114471.75
+  },
+  {
+    "date": "2026-01-05T00:00:00.000Z",
+    "processedDate": "2026-01-05T00:00:00.000Z",
+    "description": "ישראכרט",
+    "memo": "תשלום חודשי",
+    "identifier": "600935",
+    "chargedAmount": -1299.77,
+    "balance": -115771.52
+  },
+  {
+    "date": "2026-01-08T00:00:00.000Z",
+    "processedDate": "2026-01-08T00:00:00.000Z",
+    "description": "ישראכרט",
+    "memo": "תשלום חודשי",
+    "identifier": "950544",
+    "chargedAmount": -801.05,
+    "balance": -116572.57
+  },
+  {
+    "date": "2026-01-08T00:00:00.000Z",
+    "processedDate": "2026-01-08T00:00:00.000Z",
+    "description": "הוראת קבע",
+    "memo": "ועד בית",
+    "identifier": "360247",
+    "chargedAmount": -471.65,
+    "balance": -117044.22
+  },
+  {
+    "date": "2026-01-08T00:00:00.000Z",
+    "processedDate": "2026-01-08T00:00:00.000Z",
+    "description": "קצבת ילדים",
+    "memo": "ביטוח לאומי",
+    "identifier": "725084",
+    "chargedAmount": 250,
+    "balance": -116794.22
+  },
+  {
+    "date": "2026-01-09T00:00:00.000Z",
+    "processedDate": "2026-01-09T00:00:00.000Z",
+    "description": "משכנתא",
+    "memo": "בנק הפועלים",
+    "identifier": "564226",
+    "chargedAmount": -2280.05,
+    "balance": -119074.27
+  },
+  {
+    "date": "2026-01-11T00:00:00.000Z",
+    "processedDate": "2026-01-11T00:00:00.000Z",
+    "description": "העברה",
+    "memo": "שכר דירה",
+    "identifier": "876039",
+    "chargedAmount": -348.14,
+    "balance": -119422.41
+  },
+  {
+    "date": "2026-01-11T00:00:00.000Z",
+    "processedDate": "2026-01-11T00:00:00.000Z",
+    "description": "העברה",
+    "memo": "ביט מיעקב",
+    "identifier": "321275",
+    "chargedAmount": 300,
+    "balance": -119122.41
+  },
+  {
+    "date": "2026-01-15T00:00:00.000Z",
+    "processedDate": "2026-01-15T00:00:00.000Z",
+    "description": "קצבת ילדים",
+    "memo": "ביטוח לאומי",
+    "identifier": "722656",
+    "chargedAmount": 300,
+    "balance": -118822.41
+  },
+  {
+    "date": "2026-01-16T00:00:00.000Z",
+    "processedDate": "2026-01-16T00:00:00.000Z",
+    "description": "הפקדה",
+    "memo": "קרן השתלמות",
+    "identifier": "576086",
+    "chargedAmount": -1449.46,
+    "balance": -120271.87
+  },
+  {
+    "date": "2026-01-20T00:00:00.000Z",
+    "processedDate": "2026-01-20T00:00:00.000Z",
+    "description": "כאל",
+    "memo": "תשלום חודשי",
+    "identifier": "671015",
+    "chargedAmount": -2154.44,
+    "balance": -122426.31
+  },
+  {
+    "date": "2026-01-20T00:00:00.000Z",
+    "processedDate": "2026-01-20T00:00:00.000Z",
+    "description": "כאל",
+    "memo": "תשלום חודשי",
+    "identifier": "966785",
+    "chargedAmount": -4546.64,
+    "balance": -126972.95
+  },
+  {
+    "date": "2026-01-20T00:00:00.000Z",
+    "processedDate": "2026-01-20T00:00:00.000Z",
+    "description": "משכורת",
+    "memo": "חברת היי-טק בע\"מ",
+    "identifier": "931131",
+    "chargedAmount": 12000,
+    "balance": -114972.95
+  },
+  {
+    "date": "2026-01-22T00:00:00.000Z",
+    "processedDate": "2026-01-22T00:00:00.000Z",
+    "description": "משכנתא",
+    "memo": "בנק הפועלים",
+    "identifier": "822131",
+    "chargedAmount": -665.55,
+    "balance": -115638.5
+  },
+  {
+    "date": "2026-01-22T00:00:00.000Z",
+    "processedDate": "2026-01-22T00:00:00.000Z",
+    "description": "משכנתא",
+    "memo": "בנק הפועלים",
+    "identifier": "624783",
+    "chargedAmount": -4716.25,
+    "balance": -120354.75
+  },
+  {
+    "date": "2026-01-22T00:00:00.000Z",
+    "processedDate": "2026-01-22T00:00:00.000Z",
+    "description": "משכנתא",
+    "memo": "בנק הפועלים",
+    "identifier": "141797",
+    "chargedAmount": -448.19,
+    "balance": -120802.94
+  },
+  {
+    "date": "2026-01-23T00:00:00.000Z",
+    "processedDate": "2026-01-23T00:00:00.000Z",
+    "description": "הוראת קבע",
+    "memo": "ועד בית",
+    "identifier": "340044",
+    "chargedAmount": -178.03,
+    "balance": -120980.97
+  },
+  {
+    "date": "2026-01-23T00:00:00.000Z",
+    "processedDate": "2026-01-23T00:00:00.000Z",
+    "description": "העברה",
+    "memo": "שכר דירה",
+    "identifier": "121753",
+    "chargedAmount": -2956.26,
+    "balance": -123937.23
+  },
+  {
+    "date": "2026-01-23T00:00:00.000Z",
+    "processedDate": "2026-01-23T00:00:00.000Z",
+    "description": "הפקדה",
+    "memo": "קרן השתלמות",
+    "identifier": "704238",
+    "chargedAmount": -4116.04,
+    "balance": -128053.27
+  },
+  {
+    "date": "2026-01-25T00:00:00.000Z",
+    "processedDate": "2026-01-25T00:00:00.000Z",
+    "description": "משכנתא",
+    "memo": "בנק הפועלים",
+    "identifier": "290305",
+    "chargedAmount": -4584.56,
+    "balance": -132637.83
+  },
+  {
+    "date": "2026-01-25T00:00:00.000Z",
+    "processedDate": "2026-01-25T00:00:00.000Z",
+    "description": "משכנתא",
+    "memo": "בנק הפועלים",
+    "identifier": "615611",
+    "chargedAmount": -3192.18,
+    "balance": -135830.01
+  },
+  {
+    "date": "2026-01-26T00:00:00.000Z",
+    "processedDate": "2026-01-26T00:00:00.000Z",
+    "description": "הוראת קבע",
+    "memo": "ועד בית",
+    "identifier": "209680",
+    "chargedAmount": -1639.24,
+    "balance": -137469.25
+  },
+  {
+    "date": "2026-01-26T00:00:00.000Z",
+    "processedDate": "2026-01-26T00:00:00.000Z",
+    "description": "הוראת קבע",
+    "memo": "ועד בית",
+    "identifier": "619536",
+    "chargedAmount": -2087.64,
+    "balance": -139556.89
+  },
+  {
+    "date": "2026-01-28T00:00:00.000Z",
+    "processedDate": "2026-01-28T00:00:00.000Z",
+    "description": "משכורת",
+    "memo": "חברת היי-טק בע\"מ",
+    "identifier": "364659",
+    "chargedAmount": 15000,
+    "balance": -124556.89
+  },
+  {
+    "date": "2026-01-28T00:00:00.000Z",
+    "processedDate": "2026-01-28T00:00:00.000Z",
+    "description": "משכנתא",
+    "memo": "בנק הפועלים",
+    "identifier": "964998",
+    "chargedAmount": -4331.31,
+    "balance": -128888.2
+  },
+  {
+    "date": "2026-01-28T00:00:00.000Z",
+    "processedDate": "2026-01-28T00:00:00.000Z",
+    "description": "הפקדה",
+    "memo": "קרן השתלמות",
+    "identifier": "584417",
+    "chargedAmount": -4353.37,
+    "balance": -133241.57
+  },
+  {
+    "date": "2026-01-29T00:00:00.000Z",
+    "processedDate": "2026-01-29T00:00:00.000Z",
+    "description": "העברה",
+    "memo": "שכר דירה",
+    "identifier": "755788",
+    "chargedAmount": -3794.39,
+    "balance": -137035.96
+  },
+  {
+    "date": "2026-01-30T00:00:00.000Z",
+    "processedDate": "2026-01-30T00:00:00.000Z",
+    "description": "העברה",
+    "memo": "שכר דירה",
+    "identifier": "402020",
+    "chargedAmount": -698.52,
+    "balance": -137734.48
+  },
+  {
+    "date": "2026-01-31T00:00:00.000Z",
+    "processedDate": "2026-01-31T00:00:00.000Z",
+    "description": "ישראכרט",
+    "memo": "תשלום חודשי",
+    "identifier": "738448",
+    "chargedAmount": -4867.08,
+    "balance": -142601.56
+  },
+  {
+    "date": "2026-01-31T00:00:00.000Z",
+    "processedDate": "2026-01-31T00:00:00.000Z",
+    "description": "הפקדה",
+    "memo": "קרן השתלמות",
+    "identifier": "677596",
+    "chargedAmount": -833.97,
+    "balance": -143435.53
+  },
+  {
+    "date": "2026-01-31T00:00:00.000Z",
+    "processedDate": "2026-01-31T00:00:00.000Z",
+    "description": "קצבת ילדים",
+    "memo": "ביטוח לאומי",
+    "identifier": "335615",
+    "chargedAmount": 8500,
+    "balance": -134935.53
+  },
+  {
+    "date": "2026-02-01T00:00:00.000Z",
+    "processedDate": "2026-02-01T00:00:00.000Z",
+    "description": "ישראכרט",
+    "memo": "תשלום חודשי",
+    "identifier": "261450",
+    "chargedAmount": -3256.16,
+    "balance": -138191.69
+  },
+  {
+    "date": "2026-02-02T00:00:00.000Z",
+    "processedDate": "2026-02-02T00:00:00.000Z",
+    "description": "הפקדה",
+    "memo": "קרן השתלמות",
+    "identifier": "975271",
+    "chargedAmount": -1403.45,
+    "balance": -139595.14
+  },
+  {
+    "date": "2026-02-02T00:00:00.000Z",
+    "processedDate": "2026-02-02T00:00:00.000Z",
+    "description": "משכנתא",
+    "memo": "בנק הפועלים",
+    "identifier": "678043",
+    "chargedAmount": -1256.47,
+    "balance": -140851.61
+  },
+  {
+    "date": "2026-02-02T00:00:00.000Z",
+    "processedDate": "2026-02-02T00:00:00.000Z",
+    "description": "העברה",
+    "memo": "ביט מיעקב",
+    "identifier": "632929",
+    "chargedAmount": 250,
+    "balance": -140601.61
+  },
+  {
+    "date": "2026-02-03T00:00:00.000Z",
+    "processedDate": "2026-02-03T00:00:00.000Z",
+    "description": "הוראת קבע",
+    "memo": "ועד בית",
+    "identifier": "995916",
+    "chargedAmount": -3874.74,
+    "balance": -144476.35
+  },
+  {
+    "date": "2026-02-04T00:00:00.000Z",
+    "processedDate": "2026-02-04T00:00:00.000Z",
+    "description": "ישראכרט",
+    "memo": "תשלום חודשי",
+    "identifier": "413058",
+    "chargedAmount": -1450.05,
+    "balance": -145926.4
+  },
+  {
+    "date": "2026-02-04T00:00:00.000Z",
+    "processedDate": "2026-02-04T00:00:00.000Z",
+    "description": "העברה",
+    "memo": "שכר דירה",
+    "identifier": "613425",
+    "chargedAmount": -4994.57,
+    "balance": -150920.97
+  },
+  {
+    "date": "2026-02-04T00:00:00.000Z",
+    "processedDate": "2026-02-04T00:00:00.000Z",
+    "description": "משכנתא",
+    "memo": "בנק הפועלים",
+    "identifier": "461888",
+    "chargedAmount": -2715.97,
+    "balance": -153636.94
+  },
+  {
+    "date": "2026-02-06T00:00:00.000Z",
+    "processedDate": "2026-02-06T00:00:00.000Z",
+    "description": "הוראת קבע",
+    "memo": "ועד בית",
+    "identifier": "831380",
+    "chargedAmount": -4354.53,
+    "balance": -157991.47
+  },
+  {
+    "date": "2026-02-06T00:00:00.000Z",
+    "processedDate": "2026-02-06T00:00:00.000Z",
+    "description": "משכנתא",
+    "memo": "בנק הפועלים",
+    "identifier": "913217",
+    "chargedAmount": -1206.13,
+    "balance": -159197.6
+  },
+  {
+    "date": "2026-02-07T00:00:00.000Z",
+    "processedDate": "2026-02-07T00:00:00.000Z",
+    "description": "הפקדה",
+    "memo": "קרן השתלמות",
+    "identifier": "499749",
+    "chargedAmount": -4571.48,
+    "balance": -163769.08
+  },
+  {
+    "date": "2026-02-07T00:00:00.000Z",
+    "processedDate": "2026-02-07T00:00:00.000Z",
+    "description": "הפקדה",
+    "memo": "קרן השתלמות",
+    "identifier": "783691",
+    "chargedAmount": -3972.35,
+    "balance": -167741.43
+  },
+  {
+    "date": "2026-02-08T00:00:00.000Z",
+    "processedDate": "2026-02-08T00:00:00.000Z",
+    "description": "כאל",
+    "memo": "תשלום חודשי",
+    "identifier": "718849",
+    "chargedAmount": -2536.34,
+    "balance": -170277.77
+  },
+  {
+    "date": "2026-02-08T00:00:00.000Z",
+    "processedDate": "2026-02-08T00:00:00.000Z",
+    "description": "ישראכרט",
+    "memo": "תשלום חודשי",
+    "identifier": "561694",
+    "chargedAmount": -4377.24,
+    "balance": -174655.01
+  },
+  {
+    "date": "2026-02-10T00:00:00.000Z",
+    "processedDate": "2026-02-10T00:00:00.000Z",
+    "description": "משכנתא",
+    "memo": "בנק הפועלים",
+    "identifier": "261859",
+    "chargedAmount": -4361.12,
+    "balance": -179016.13
+  },
+  {
+    "date": "2026-02-12T00:00:00.000Z",
+    "processedDate": "2026-02-12T00:00:00.000Z",
+    "description": "הפקדה",
+    "memo": "קרן השתלמות",
+    "identifier": "184216",
+    "chargedAmount": -2017.54,
+    "balance": -181033.67
+  },
+  {
+    "date": "2026-02-12T00:00:00.000Z",
+    "processedDate": "2026-02-12T00:00:00.000Z",
+    "description": "הפקדה",
+    "memo": "קרן השתלמות",
+    "identifier": "498468",
+    "chargedAmount": -4303.74,
+    "balance": -185337.41
+  },
+  {
+    "date": "2026-02-13T00:00:00.000Z",
+    "processedDate": "2026-02-13T00:00:00.000Z",
+    "description": "משכנתא",
+    "memo": "בנק הפועלים",
+    "identifier": "137642",
+    "chargedAmount": -4368.3,
+    "balance": -189705.71
+  },
+  {
+    "date": "2026-02-13T00:00:00.000Z",
+    "processedDate": "2026-02-13T00:00:00.000Z",
+    "description": "כאל",
+    "memo": "תשלום חודשי",
+    "identifier": "401338",
+    "chargedAmount": -3174.25,
+    "balance": -192879.96
+  },
+  {
+    "date": "2026-02-13T00:00:00.000Z",
+    "processedDate": "2026-02-13T00:00:00.000Z",
+    "description": "הפקדה",
+    "memo": "קרן השתלמות",
+    "identifier": "203225",
+    "chargedAmount": -497.38,
+    "balance": -193377.34
+  },
+  {
+    "date": "2026-02-14T00:00:00.000Z",
+    "processedDate": "2026-02-14T00:00:00.000Z",
+    "description": "משכנתא",
+    "memo": "בנק הפועלים",
+    "identifier": "414012",
+    "chargedAmount": -873.51,
+    "balance": -194250.85
+  },
+  {
+    "date": "2026-02-14T00:00:00.000Z",
+    "processedDate": "2026-02-14T00:00:00.000Z",
+    "description": "ישראכרט",
+    "memo": "תשלום חודשי",
+    "identifier": "158845",
+    "chargedAmount": -1655.65,
+    "balance": -195906.5
+  },
+  {
+    "date": "2026-02-14T00:00:00.000Z",
+    "processedDate": "2026-02-14T00:00:00.000Z",
+    "description": "הוראת קבע",
+    "memo": "ועד בית",
+    "identifier": "356059",
+    "chargedAmount": -2181.9,
+    "balance": -198088.4
+  },
+  {
+    "date": "2026-02-15T00:00:00.000Z",
+    "processedDate": "2026-02-15T00:00:00.000Z",
+    "description": "כאל",
+    "memo": "תשלום חודשי",
+    "identifier": "182804",
+    "chargedAmount": -891.42,
+    "balance": -198979.82
+  },
+  {
+    "date": "2026-02-15T00:00:00.000Z",
+    "processedDate": "2026-02-15T00:00:00.000Z",
+    "description": "משכנתא",
+    "memo": "בנק הפועלים",
+    "identifier": "352528",
+    "chargedAmount": -3117.57,
+    "balance": -202097.39
+  },
+  {
+    "date": "2026-02-15T00:00:00.000Z",
+    "processedDate": "2026-02-15T00:00:00.000Z",
+    "description": "העברה",
+    "memo": "שכר דירה",
+    "identifier": "583550",
+    "chargedAmount": -758.43,
+    "balance": -202855.82
+  },
+  {
+    "date": "2026-02-16T00:00:00.000Z",
+    "processedDate": "2026-02-16T00:00:00.000Z",
+    "description": "ישראכרט",
+    "memo": "תשלום חודשי",
+    "identifier": "587853",
+    "chargedAmount": -4499.6,
+    "balance": -207355.42
+  },
+  {
+    "date": "2026-02-16T00:00:00.000Z",
+    "processedDate": "2026-02-16T00:00:00.000Z",
+    "description": "הפקדה",
+    "memo": "קרן השתלמות",
+    "identifier": "177449",
+    "chargedAmount": -2755.66,
+    "balance": -210111.08
+  },
+  {
+    "date": "2026-02-17T00:00:00.000Z",
+    "processedDate": "2026-02-17T00:00:00.000Z",
+    "description": "הוראת קבע",
+    "memo": "ועד בית",
+    "identifier": "544920",
+    "chargedAmount": -3212.75,
+    "balance": -213323.83
+  },
+  {
+    "date": "2026-02-17T00:00:00.000Z",
+    "processedDate": "2026-02-17T00:00:00.000Z",
+    "description": "משכנתא",
+    "memo": "בנק הפועלים",
+    "identifier": "308894",
+    "chargedAmount": -4234.25,
+    "balance": -217558.08
+  },
+  {
+    "date": "2026-02-18T00:00:00.000Z",
+    "processedDate": "2026-02-18T00:00:00.000Z",
+    "description": "קצבת ילדים",
+    "memo": "ביטוח לאומי",
+    "identifier": "476395",
+    "chargedAmount": 250,
+    "balance": -217308.08
+  },
+  {
+    "date": "2026-02-18T00:00:00.000Z",
+    "processedDate": "2026-02-18T00:00:00.000Z",
+    "description": "הפקדה",
+    "memo": "קרן השתלמות",
+    "identifier": "970357",
+    "chargedAmount": -1511.39,
+    "balance": -218819.47
+  },
+  {
+    "date": "2026-02-19T00:00:00.000Z",
+    "processedDate": "2026-02-19T00:00:00.000Z",
+    "description": "משכורת",
+    "memo": "חברת היי-טק בע\"מ",
+    "identifier": "881369",
+    "chargedAmount": 250,
+    "balance": -218569.47
+  },
+  {
+    "date": "2026-02-19T00:00:00.000Z",
+    "processedDate": "2026-02-19T00:00:00.000Z",
+    "description": "הוראת קבע",
+    "memo": "ועד בית",
+    "identifier": "341296",
+    "chargedAmount": -3889.92,
+    "balance": -222459.39
+  },
+  {
+    "date": "2026-02-20T00:00:00.000Z",
+    "processedDate": "2026-02-20T00:00:00.000Z",
+    "description": "כאל",
+    "memo": "תשלום חודשי",
+    "identifier": "810687",
+    "chargedAmount": -3123.41,
+    "balance": -225582.8
+  },
+  {
+    "date": "2026-02-20T00:00:00.000Z",
+    "processedDate": "2026-02-20T00:00:00.000Z",
+    "description": "הפקדה",
+    "memo": "קרן השתלמות",
+    "identifier": "243423",
+    "chargedAmount": -3420.23,
+    "balance": -229003.03
+  },
+  {
+    "date": "2026-02-21T00:00:00.000Z",
+    "processedDate": "2026-02-21T00:00:00.000Z",
+    "description": "הוראת קבע",
+    "memo": "ועד בית",
+    "identifier": "134985",
+    "chargedAmount": -3953.62,
+    "balance": -232956.65
+  },
+  {
+    "date": "2026-02-21T00:00:00.000Z",
+    "processedDate": "2026-02-21T00:00:00.000Z",
+    "description": "הפקדה",
+    "memo": "קרן השתלמות",
+    "identifier": "409445",
+    "chargedAmount": -700.49,
+    "balance": -233657.14
+  },
+  {
+    "date": "2026-02-21T00:00:00.000Z",
+    "processedDate": "2026-02-21T00:00:00.000Z",
+    "description": "משכנתא",
+    "memo": "בנק הפועלים",
+    "identifier": "238579",
+    "chargedAmount": -919.42,
+    "balance": -234576.56
+  },
+  {
+    "date": "2026-02-22T00:00:00.000Z",
+    "processedDate": "2026-02-22T00:00:00.000Z",
+    "description": "הוראת קבע",
+    "memo": "ועד בית",
+    "identifier": "369452",
+    "chargedAmount": -4160.84,
+    "balance": -238737.4
+  },
+  {
+    "date": "2026-02-22T00:00:00.000Z",
+    "processedDate": "2026-02-22T00:00:00.000Z",
+    "description": "משכנתא",
+    "memo": "בנק הפועלים",
+    "identifier": "409478",
+    "chargedAmount": -4838.55,
+    "balance": -243575.95
+  },
+  {
+    "date": "2026-02-23T00:00:00.000Z",
+    "processedDate": "2026-02-23T00:00:00.000Z",
+    "description": "משכנתא",
+    "memo": "בנק הפועלים",
+    "identifier": "247594",
+    "chargedAmount": -4816.32,
+    "balance": -248392.27
+  },
+  {
+    "date": "2026-02-23T00:00:00.000Z",
+    "processedDate": "2026-02-23T00:00:00.000Z",
+    "description": "כאל",
+    "memo": "תשלום חודשי",
+    "identifier": "859396",
+    "chargedAmount": -4307.7,
+    "balance": -252699.97
+  },
+  {
+    "date": "2026-02-24T00:00:00.000Z",
+    "processedDate": "2026-02-24T00:00:00.000Z",
+    "description": "העברה",
+    "memo": "שכר דירה",
+    "identifier": "929090",
+    "chargedAmount": -1860.59,
+    "balance": -254560.56
+  },
+  {
+    "date": "2026-02-24T00:00:00.000Z",
+    "processedDate": "2026-02-24T00:00:00.000Z",
+    "description": "הוראת קבע",
+    "memo": "ועד בית",
+    "identifier": "576877",
+    "chargedAmount": -2706.03,
+    "balance": -257266.59
+  },
+  {
+    "date": "2026-02-26T00:00:00.000Z",
+    "processedDate": "2026-02-26T00:00:00.000Z",
+    "description": "הפקדה",
+    "memo": "קרן השתלמות",
+    "identifier": "213609",
+    "chargedAmount": -4704.44,
+    "balance": -261971.03
+  },
+  {
+    "date": "2026-02-26T00:00:00.000Z",
+    "processedDate": "2026-02-26T00:00:00.000Z",
+    "description": "משכנתא",
+    "memo": "בנק הפועלים",
+    "identifier": "688678",
+    "chargedAmount": -173.87,
+    "balance": -262144.9
+  },
+  {
+    "date": "2026-02-28T00:00:00.000Z",
+    "processedDate": "2026-02-28T00:00:00.000Z",
+    "description": "קצבת ילדים",
+    "memo": "ביטוח לאומי",
+    "identifier": "416869",
+    "chargedAmount": 300,
+    "balance": -261844.9
+  },
+  {
+    "date": "2026-02-28T00:00:00.000Z",
+    "processedDate": "2026-02-28T00:00:00.000Z",
+    "description": "ישראכרט",
+    "memo": "תשלום חודשי",
+    "identifier": "139019",
+    "chargedAmount": -741.9,
+    "balance": -262586.8
+  },
+  {
+    "date": "2026-02-28T00:00:00.000Z",
+    "processedDate": "2026-02-28T00:00:00.000Z",
+    "description": "משכנתא",
+    "memo": "בנק הפועלים",
+    "identifier": "346205",
+    "chargedAmount": -624.8,
+    "balance": -263211.6
+  },
+  {
+    "date": "2026-03-01T00:00:00.000Z",
+    "processedDate": "2026-03-01T00:00:00.000Z",
+    "description": "הוראת קבע",
+    "memo": "ועד בית",
+    "identifier": "879238",
+    "chargedAmount": -3368.91,
+    "balance": -266580.51
+  },
+  {
+    "date": "2026-03-02T00:00:00.000Z",
+    "processedDate": "2026-03-02T00:00:00.000Z",
+    "description": "הפקדה",
+    "memo": "קרן השתלמות",
+    "identifier": "535037",
+    "chargedAmount": -3646.67,
+    "balance": -270227.18
+  },
+  {
+    "date": "2026-03-02T00:00:00.000Z",
+    "processedDate": "2026-03-02T00:00:00.000Z",
+    "description": "משכנתא",
+    "memo": "בנק הפועלים",
+    "identifier": "393328",
+    "chargedAmount": -3097.48,
+    "balance": -273324.66
+  },
+  {
+    "date": "2026-03-02T00:00:00.000Z",
+    "processedDate": "2026-03-02T00:00:00.000Z",
+    "description": "זיכוי",
+    "memo": "החזר מס",
+    "identifier": "564920",
+    "chargedAmount": 12000,
+    "balance": -261324.66
+  },
+  {
+    "date": "2026-03-03T00:00:00.000Z",
+    "processedDate": "2026-03-03T00:00:00.000Z",
+    "description": "ישראכרט",
+    "memo": "תשלום חודשי",
+    "identifier": "485178",
+    "chargedAmount": -4905.59,
+    "balance": -266230.25
+  },
+  {
+    "date": "2026-03-04T00:00:00.000Z",
+    "processedDate": "2026-03-04T00:00:00.000Z",
+    "description": "משכנתא",
+    "memo": "בנק הפועלים",
+    "identifier": "228093",
+    "chargedAmount": -1415.61,
+    "balance": -267645.86
+  },
+  {
+    "date": "2026-03-04T00:00:00.000Z",
+    "processedDate": "2026-03-04T00:00:00.000Z",
+    "description": "משכנתא",
+    "memo": "בנק הפועלים",
+    "identifier": "322409",
+    "chargedAmount": -503.78,
+    "balance": -268149.64
+  },
+  {
+    "date": "2026-03-04T00:00:00.000Z",
+    "processedDate": "2026-03-04T00:00:00.000Z",
+    "description": "העברה",
+    "memo": "שכר דירה",
+    "identifier": "153035",
+    "chargedAmount": -4856.91,
+    "balance": -273006.55
+  },
+  {
+    "date": "2026-03-05T00:00:00.000Z",
+    "processedDate": "2026-03-05T00:00:00.000Z",
+    "description": "העברה",
+    "memo": "שכר דירה",
+    "identifier": "970127",
+    "chargedAmount": -1065.77,
+    "balance": -274072.32
+  },
+  {
+    "date": "2026-03-06T00:00:00.000Z",
+    "processedDate": "2026-03-06T00:00:00.000Z",
+    "description": "כאל",
+    "memo": "תשלום חודשי",
+    "identifier": "254721",
+    "chargedAmount": -1676.37,
+    "balance": -275748.69
+  },
+  {
+    "date": "2026-03-07T00:00:00.000Z",
+    "processedDate": "2026-03-07T00:00:00.000Z",
+    "description": "העברה",
+    "memo": "ביט מיעקב",
+    "identifier": "666456",
+    "chargedAmount": 12000,
+    "balance": -263748.69
+  },
+  {
+    "date": "2026-03-07T00:00:00.000Z",
+    "processedDate": "2026-03-07T00:00:00.000Z",
+    "description": "כאל",
+    "memo": "תשלום חודשי",
+    "identifier": "127032",
+    "chargedAmount": -594.14,
+    "balance": -264342.83
+  },
+  {
+    "date": "2026-03-07T00:00:00.000Z",
+    "processedDate": "2026-03-07T00:00:00.000Z",
+    "description": "זיכוי",
+    "memo": "החזר מס",
+    "identifier": "717457",
+    "chargedAmount": 12000,
+    "balance": -252342.83
+  },
+  {
+    "date": "2026-03-11T00:00:00.000Z",
+    "processedDate": "2026-03-11T00:00:00.000Z",
+    "description": "משכורת",
+    "memo": "חברת היי-טק בע\"מ",
+    "identifier": "570050",
+    "chargedAmount": 500,
+    "balance": -251842.83
+  },
+  {
+    "date": "2026-03-11T00:00:00.000Z",
+    "processedDate": "2026-03-11T00:00:00.000Z",
+    "description": "העברה",
+    "memo": "שכר דירה",
+    "identifier": "573962",
+    "chargedAmount": -2988.65,
+    "balance": -254831.48
+  },
+  {
+    "date": "2026-03-11T00:00:00.000Z",
+    "processedDate": "2026-03-11T00:00:00.000Z",
+    "description": "העברה",
+    "memo": "שכר דירה",
+    "identifier": "921273",
+    "chargedAmount": -264.66,
+    "balance": -255096.14
+  },
+  {
+    "date": "2026-03-12T00:00:00.000Z",
+    "processedDate": "2026-03-12T00:00:00.000Z",
+    "description": "משכנתא",
+    "memo": "בנק הפועלים",
+    "identifier": "132663",
+    "chargedAmount": -3234.54,
+    "balance": -258330.68
+  },
+  {
+    "date": "2026-03-12T00:00:00.000Z",
+    "processedDate": "2026-03-12T00:00:00.000Z",
+    "description": "קצבת ילדים",
+    "memo": "ביטוח לאומי",
+    "identifier": "546980",
+    "chargedAmount": 500,
+    "balance": -257830.68
+  },
+  {
+    "date": "2026-03-12T00:00:00.000Z",
+    "processedDate": "2026-03-12T00:00:00.000Z",
+    "description": "משכנתא",
+    "memo": "בנק הפועלים",
+    "identifier": "565108",
+    "chargedAmount": -3576.39,
+    "balance": -261407.07
+  },
+  {
+    "date": "2026-03-15T00:00:00.000Z",
+    "processedDate": "2026-03-15T00:00:00.000Z",
+    "description": "זיכוי",
+    "memo": "החזר מס",
+    "identifier": "726410",
+    "chargedAmount": 500,
+    "balance": -260907.07
+  },
+  {
+    "date": "2026-03-16T00:00:00.000Z",
+    "processedDate": "2026-03-16T00:00:00.000Z",
+    "description": "משכנתא",
+    "memo": "בנק הפועלים",
+    "identifier": "835869",
+    "chargedAmount": -540.93,
+    "balance": -261448.0
+  },
+  {
+    "date": "2026-03-16T00:00:00.000Z",
+    "processedDate": "2026-03-16T00:00:00.000Z",
+    "description": "העברה",
+    "memo": "ביט מיעקב",
+    "identifier": "573489",
+    "chargedAmount": 500,
+    "balance": -260948.0
+  },
+  {
+    "date": "2026-03-17T00:00:00.000Z",
+    "processedDate": "2026-03-17T00:00:00.000Z",
+    "description": "משכנתא",
+    "memo": "בנק הפועלים",
+    "identifier": "865054",
+    "chargedAmount": -2023.71,
+    "balance": -262971.71
+  },
+  {
+    "date": "2026-03-17T00:00:00.000Z",
+    "processedDate": "2026-03-17T00:00:00.000Z",
+    "description": "קצבת ילדים",
+    "memo": "ביטוח לאומי",
+    "identifier": "797416",
+    "chargedAmount": 15000,
+    "balance": -247971.71
+  },
+  {
+    "date": "2026-03-19T00:00:00.000Z",
+    "processedDate": "2026-03-19T00:00:00.000Z",
+    "description": "ישראכרט",
+    "memo": "תשלום חודשי",
+    "identifier": "189511",
+    "chargedAmount": -501.56,
+    "balance": -248473.27
+  },
+  {
+    "date": "2026-03-19T00:00:00.000Z",
+    "processedDate": "2026-03-19T00:00:00.000Z",
+    "description": "משכורת",
+    "memo": "חברת היי-טק בע\"מ",
+    "identifier": "874683",
+    "chargedAmount": 300,
+    "balance": -248173.27
+  },
+  {
+    "date": "2026-03-19T00:00:00.000Z",
+    "processedDate": "2026-03-19T00:00:00.000Z",
+    "description": "כאל",
+    "memo": "תשלום חודשי",
+    "identifier": "714953",
+    "chargedAmount": -2804.04,
+    "balance": -250977.31
+  },
+  {
+    "date": "2026-03-20T00:00:00.000Z",
+    "processedDate": "2026-03-20T00:00:00.000Z",
+    "description": "ישראכרט",
+    "memo": "תשלום חודשי",
+    "identifier": "797660",
+    "chargedAmount": -2083.5,
+    "balance": -253060.81
+  },
+  {
+    "date": "2026-03-20T00:00:00.000Z",
+    "processedDate": "2026-03-20T00:00:00.000Z",
+    "description": "משכנתא",
+    "memo": "בנק הפועלים",
+    "identifier": "856086",
+    "chargedAmount": -4347.06,
+    "balance": -257407.87
+  },
+  {
+    "date": "2026-03-20T00:00:00.000Z",
+    "processedDate": "2026-03-20T00:00:00.000Z",
+    "description": "זיכוי",
+    "memo": "החזר מס",
+    "identifier": "427626",
+    "chargedAmount": 250,
+    "balance": -257157.87
+  },
+  {
+    "date": "2026-03-22T00:00:00.000Z",
+    "processedDate": "2026-03-22T00:00:00.000Z",
+    "description": "משכנתא",
+    "memo": "בנק הפועלים",
+    "identifier": "213475",
+    "chargedAmount": -1160.01,
+    "balance": -258317.88
+  },
+  {
+    "date": "2026-03-24T00:00:00.000Z",
+    "processedDate": "2026-03-24T00:00:00.000Z",
+    "description": "העברה",
+    "memo": "שכר דירה",
+    "identifier": "549956",
+    "chargedAmount": -1169.49,
+    "balance": -259487.37
+  },
+  {
+    "date": "2026-03-25T00:00:00.000Z",
+    "processedDate": "2026-03-25T00:00:00.000Z",
+    "description": "הפקדה",
+    "memo": "קרן השתלמות",
+    "identifier": "738577",
+    "chargedAmount": -2805.86,
+    "balance": -262293.23
+  },
+  {
+    "date": "2026-03-25T00:00:00.000Z",
+    "processedDate": "2026-03-25T00:00:00.000Z",
+    "description": "הפקדה",
+    "memo": "קרן השתלמות",
+    "identifier": "289179",
+    "chargedAmount": -1373.87,
+    "balance": -263667.1
+  },
+  {
+    "date": "2026-03-25T00:00:00.000Z",
+    "processedDate": "2026-03-25T00:00:00.000Z",
+    "description": "הוראת קבע",
+    "memo": "ועד בית",
+    "identifier": "468074",
+    "chargedAmount": -4611.61,
+    "balance": -268278.71
+  },
+  {
+    "date": "2026-03-27T00:00:00.000Z",
+    "processedDate": "2026-03-27T00:00:00.000Z",
+    "description": "ישראכרט",
+    "memo": "תשלום חודשי",
+    "identifier": "763928",
+    "chargedAmount": -752.28,
+    "balance": -269030.99
+  },
+  {
+    "date": "2026-03-27T00:00:00.000Z",
+    "processedDate": "2026-03-27T00:00:00.000Z",
+    "description": "ישראכרט",
+    "memo": "תשלום חודשי",
+    "identifier": "325583",
+    "chargedAmount": -3743.25,
+    "balance": -272774.24
+  },
+  {
+    "date": "2026-03-27T00:00:00.000Z",
+    "processedDate": "2026-03-27T00:00:00.000Z",
+    "description": "משכנתא",
+    "memo": "בנק הפועלים",
+    "identifier": "488028",
+    "chargedAmount": -1737.44,
+    "balance": -274511.68
+  },
+  {
+    "date": "2026-03-30T00:00:00.000Z",
+    "processedDate": "2026-03-30T00:00:00.000Z",
+    "description": "משכורת",
+    "memo": "חברת היי-טק בע\"מ",
+    "identifier": "265056",
+    "chargedAmount": 12000,
+    "balance": -262511.68
+  },
+  {
+    "date": "2026-03-30T00:00:00.000Z",
+    "processedDate": "2026-03-30T00:00:00.000Z",
+    "description": "ישראכרט",
+    "memo": "תשלום חודשי",
+    "identifier": "385320",
+    "chargedAmount": -3386.15,
+    "balance": -265897.83
+  },
+  {
+    "date": "2026-03-30T00:00:00.000Z",
+    "processedDate": "2026-03-30T00:00:00.000Z",
+    "description": "משכנתא",
+    "memo": "בנק הפועלים",
+    "identifier": "563516",
+    "chargedAmount": -2454.03,
+    "balance": -268351.86
+  },
+  {
+    "date": "2026-03-31T00:00:00.000Z",
+    "processedDate": "2026-03-31T00:00:00.000Z",
+    "description": "ישראכרט",
+    "memo": "תשלום חודשי",
+    "identifier": "216276",
+    "chargedAmount": -1758.61,
+    "balance": -270110.47
+  },
+  {
+    "date": "2026-04-02T00:00:00.000Z",
+    "processedDate": "2026-04-02T00:00:00.000Z",
+    "description": "הוראת קבע",
+    "memo": "ועד בית",
+    "identifier": "514463",
+    "chargedAmount": -274.82,
+    "balance": -270385.29
+  },
+  {
+    "date": "2026-04-02T00:00:00.000Z",
+    "processedDate": "2026-04-02T00:00:00.000Z",
+    "description": "ישראכרט",
+    "memo": "תשלום חודשי",
+    "identifier": "416061",
+    "chargedAmount": -88.05,
+    "balance": -270473.34
+  },
+  {
+    "date": "2026-04-03T00:00:00.000Z",
+    "processedDate": "2026-04-03T00:00:00.000Z",
+    "description": "הוראת קבע",
+    "memo": "ועד בית",
+    "identifier": "108105",
+    "chargedAmount": -1674.21,
+    "balance": -272147.55
+  },
+  {
+    "date": "2026-04-04T00:00:00.000Z",
+    "processedDate": "2026-04-04T00:00:00.000Z",
+    "description": "משכנתא",
+    "memo": "בנק הפועלים",
+    "identifier": "341288",
+    "chargedAmount": -2686.28,
+    "balance": -274833.83
+  },
+  {
+    "date": "2026-04-04T00:00:00.000Z",
+    "processedDate": "2026-04-04T00:00:00.000Z",
+    "description": "הפקדה",
+    "memo": "קרן השתלמות",
+    "identifier": "175576",
+    "chargedAmount": -4040.69,
+    "balance": -278874.52
+  },
+  {
+    "date": "2026-04-06T00:00:00.000Z",
+    "processedDate": "2026-04-06T00:00:00.000Z",
+    "description": "משכורת",
+    "memo": "חברת היי-טק בע\"מ",
+    "identifier": "703727",
+    "chargedAmount": 15000,
+    "balance": -263874.52
+  },
+  {
+    "date": "2026-04-06T00:00:00.000Z",
+    "processedDate": "2026-04-06T00:00:00.000Z",
+    "description": "משכנתא",
+    "memo": "בנק הפועלים",
+    "identifier": "537983",
+    "chargedAmount": -3562.02,
+    "balance": -267436.54
+  },
+  {
+    "date": "2026-04-08T00:00:00.000Z",
+    "processedDate": "2026-04-08T00:00:00.000Z",
+    "description": "העברה",
+    "memo": "שכר דירה",
+    "identifier": "823108",
+    "chargedAmount": -2327.48,
+    "balance": -269764.02
+  },
+  {
+    "date": "2026-04-08T00:00:00.000Z",
+    "processedDate": "2026-04-08T00:00:00.000Z",
+    "description": "ישראכרט",
+    "memo": "תשלום חודשי",
+    "identifier": "211005",
+    "chargedAmount": -2211.72,
+    "balance": -271975.74
+  },
+  {
+    "date": "2026-04-10T00:00:00.000Z",
+    "processedDate": "2026-04-10T00:00:00.000Z",
+    "description": "זיכוי",
+    "memo": "החזר מס",
+    "identifier": "456005",
+    "chargedAmount": 300,
+    "balance": -271675.74
+  },
+  {
+    "date": "2026-04-10T00:00:00.000Z",
+    "processedDate": "2026-04-10T00:00:00.000Z",
+    "description": "כאל",
+    "memo": "תשלום חודשי",
+    "identifier": "763984",
+    "chargedAmount": -428.08,
+    "balance": -272103.82
+  },
+  {
+    "date": "2026-04-10T00:00:00.000Z",
+    "processedDate": "2026-04-10T00:00:00.000Z",
+    "description": "העברה",
+    "memo": "ביט מיעקב",
+    "identifier": "468154",
+    "chargedAmount": 15000,
+    "balance": -257103.82
+  },
+  {
+    "date": "2026-04-11T00:00:00.000Z",
+    "processedDate": "2026-04-11T00:00:00.000Z",
+    "description": "כאל",
+    "memo": "תשלום חודשי",
+    "identifier": "368402",
+    "chargedAmount": -558.88,
+    "balance": -257662.7
+  },
+  {
+    "date": "2026-04-11T00:00:00.000Z",
+    "processedDate": "2026-04-11T00:00:00.000Z",
+    "description": "העברה",
+    "memo": "שכר דירה",
+    "identifier": "896028",
+    "chargedAmount": -806.71,
+    "balance": -258469.41
+  },
+  {
+    "date": "2026-04-11T00:00:00.000Z",
+    "processedDate": "2026-04-11T00:00:00.000Z",
+    "description": "כאל",
+    "memo": "תשלום חודשי",
+    "identifier": "758452",
+    "chargedAmount": -4758.9,
+    "balance": -263228.31
+  },
+  {
+    "date": "2026-04-12T00:00:00.000Z",
+    "processedDate": "2026-04-12T00:00:00.000Z",
+    "description": "משכנתא",
+    "memo": "בנק הפועלים",
+    "identifier": "691912",
+    "chargedAmount": -3421.61,
+    "balance": -266649.92
+  },
+  {
+    "date": "2026-04-12T00:00:00.000Z",
+    "processedDate": "2026-04-12T00:00:00.000Z",
+    "description": "העברה",
+    "memo": "שכר דירה",
+    "identifier": "757685",
+    "chargedAmount": -1649.88,
+    "balance": -268299.8
+  },
+  {
+    "date": "2026-04-12T00:00:00.000Z",
+    "processedDate": "2026-04-12T00:00:00.000Z",
+    "description": "משכנתא",
+    "memo": "בנק הפועלים",
+    "identifier": "563688",
+    "chargedAmount": -388.02,
+    "balance": -268687.82
+  },
+  {
+    "date": "2026-04-13T00:00:00.000Z",
+    "processedDate": "2026-04-13T00:00:00.000Z",
+    "description": "הוראת קבע",
+    "memo": "ועד בית",
+    "identifier": "425486",
+    "chargedAmount": -2561.32,
+    "balance": -271249.14
+  },
+  {
+    "date": "2026-04-13T00:00:00.000Z",
+    "processedDate": "2026-04-13T00:00:00.000Z",
+    "description": "ישראכרט",
+    "memo": "תשלום חודשי",
+    "identifier": "972097",
+    "chargedAmount": -331.61,
+    "balance": -271580.75
+  },
+  {
+    "date": "2026-04-15T00:00:00.000Z",
+    "processedDate": "2026-04-15T00:00:00.000Z",
+    "description": "העברה",
+    "memo": "שכר דירה",
+    "identifier": "708519",
+    "chargedAmount": -1953.19,
+    "balance": -273533.94
+  },
+  {
+    "date": "2026-04-16T00:00:00.000Z",
+    "processedDate": "2026-04-16T00:00:00.000Z",
+    "description": "משכנתא",
+    "memo": "בנק הפועלים",
+    "identifier": "699425",
+    "chargedAmount": -4549.8,
+    "balance": -278083.74
+  },
+  {
+    "date": "2026-04-16T00:00:00.000Z",
+    "processedDate": "2026-04-16T00:00:00.000Z",
+    "description": "הוראת קבע",
+    "memo": "ועד בית",
+    "identifier": "625721",
+    "chargedAmount": -3044.78,
+    "balance": -281128.52
+  },
+  {
+    "date": "2026-04-16T00:00:00.000Z",
+    "processedDate": "2026-04-16T00:00:00.000Z",
+    "description": "ישראכרט",
+    "memo": "תשלום חודשי",
+    "identifier": "950360",
+    "chargedAmount": -2280.09,
+    "balance": -283408.61
+  },
+  {
+    "date": "2026-04-17T00:00:00.000Z",
+    "processedDate": "2026-04-17T00:00:00.000Z",
+    "description": "ישראכרט",
+    "memo": "תשלום חודשי",
+    "identifier": "280941",
+    "chargedAmount": -2547.52,
+    "balance": -285956.13
+  },
+  {
+    "date": "2026-04-17T00:00:00.000Z",
+    "processedDate": "2026-04-17T00:00:00.000Z",
+    "description": "קצבת ילדים",
+    "memo": "ביטוח לאומי",
+    "identifier": "649525",
+    "chargedAmount": 500,
+    "balance": -285456.13
+  },
+  {
+    "date": "2026-04-18T00:00:00.000Z",
+    "processedDate": "2026-04-18T00:00:00.000Z",
+    "description": "הוראת קבע",
+    "memo": "ועד בית",
+    "identifier": "912085",
+    "chargedAmount": -1967.71,
+    "balance": -287423.84
+  },
+  {
+    "date": "2026-04-20T00:00:00.000Z",
+    "processedDate": "2026-04-20T00:00:00.000Z",
+    "description": "ישראכרט",
+    "memo": "תשלום חודשי",
+    "identifier": "685066",
+    "chargedAmount": -1681.97,
+    "balance": -289105.81
+  },
+  {
+    "date": "2026-04-20T00:00:00.000Z",
+    "processedDate": "2026-04-20T00:00:00.000Z",
+    "description": "הוראת קבע",
+    "memo": "ועד בית",
+    "identifier": "992931",
+    "chargedAmount": -1297.38,
+    "balance": -290403.19
+  },
+  {
+    "date": "2026-04-20T00:00:00.000Z",
+    "processedDate": "2026-04-20T00:00:00.000Z",
+    "description": "העברה",
+    "memo": "שכר דירה",
+    "identifier": "449555",
+    "chargedAmount": -4372.73,
+    "balance": -294775.92
+  },
+  {
+    "date": "2026-04-22T00:00:00.000Z",
+    "processedDate": "2026-04-22T00:00:00.000Z",
+    "description": "הפקדה",
+    "memo": "קרן השתלמות",
+    "identifier": "510997",
+    "chargedAmount": -3507.48,
+    "balance": -298283.4
+  },
+  {
+    "date": "2026-04-22T00:00:00.000Z",
+    "processedDate": "2026-04-22T00:00:00.000Z",
+    "description": "משכורת",
+    "memo": "חברת היי-טק בע\"מ",
+    "identifier": "686072",
+    "chargedAmount": 15000,
+    "balance": -283283.4
+  },
+  {
+    "date": "2026-04-24T00:00:00.000Z",
+    "processedDate": "2026-04-24T00:00:00.000Z",
+    "description": "הפקדה",
+    "memo": "קרן השתלמות",
+    "identifier": "651963",
+    "chargedAmount": -4985.96,
+    "balance": -288269.36
+  },
+  {
+    "date": "2026-04-26T00:00:00.000Z",
+    "processedDate": "2026-04-26T00:00:00.000Z",
+    "description": "הוראת קבע",
+    "memo": "ועד בית",
+    "identifier": "324597",
+    "chargedAmount": -1578.89,
+    "balance": -289848.25
+  },
+  {
+    "date": "2026-04-26T00:00:00.000Z",
+    "processedDate": "2026-04-26T00:00:00.000Z",
+    "description": "משכנתא",
+    "memo": "בנק הפועלים",
+    "identifier": "244247",
+    "chargedAmount": -1000.43,
+    "balance": -290848.68
+  },
+  {
+    "date": "2026-04-26T00:00:00.000Z",
+    "processedDate": "2026-04-26T00:00:00.000Z",
+    "description": "הוראת קבע",
+    "memo": "ועד בית",
+    "identifier": "206053",
+    "chargedAmount": -4229.92,
+    "balance": -295078.6
+  },
+  {
+    "date": "2026-04-27T00:00:00.000Z",
+    "processedDate": "2026-04-27T00:00:00.000Z",
+    "description": "העברה",
+    "memo": "שכר דירה",
+    "identifier": "453123",
+    "chargedAmount": -236.85,
+    "balance": -295315.45
+  },
+  {
+    "date": "2026-04-27T00:00:00.000Z",
+    "processedDate": "2026-04-27T00:00:00.000Z",
+    "description": "העברה",
+    "memo": "שכר דירה",
+    "identifier": "495019",
+    "chargedAmount": -698.69,
+    "balance": -296014.14
+  },
+  {
+    "date": "2026-04-27T00:00:00.000Z",
+    "processedDate": "2026-04-27T00:00:00.000Z",
+    "description": "כאל",
+    "memo": "תשלום חודשי",
+    "identifier": "908554",
+    "chargedAmount": -4165.16,
+    "balance": -300179.3
+  },
+  {
+    "date": "2026-04-28T00:00:00.000Z",
+    "processedDate": "2026-04-28T00:00:00.000Z",
+    "description": "ישראכרט",
+    "memo": "תשלום חודשי",
+    "identifier": "809217",
+    "chargedAmount": -2083.75,
+    "balance": -302263.05
+  },
+  {
+    "date": "2026-04-29T00:00:00.000Z",
+    "processedDate": "2026-04-29T00:00:00.000Z",
+    "description": "הפקדה",
+    "memo": "קרן השתלמות",
+    "identifier": "345369",
+    "chargedAmount": -3929.81,
+    "balance": -306192.86
+  },
+  {
+    "date": "2026-04-29T00:00:00.000Z",
+    "processedDate": "2026-04-29T00:00:00.000Z",
+    "description": "הוראת קבע",
+    "memo": "ועד בית",
+    "identifier": "922471",
+    "chargedAmount": -4829.7,
+    "balance": -311022.56
+  },
+  {
+    "date": "2026-04-30T00:00:00.000Z",
+    "processedDate": "2026-04-30T00:00:00.000Z",
+    "description": "העברה",
+    "memo": "שכר דירה",
+    "identifier": "584106",
+    "chargedAmount": -4922.98,
+    "balance": -315945.54
+  },
+  {
+    "date": "2026-05-01T00:00:00.000Z",
+    "processedDate": "2026-05-01T00:00:00.000Z",
+    "description": "משכנתא",
+    "memo": "בנק הפועלים",
+    "identifier": "956572",
+    "chargedAmount": -4833.03,
+    "balance": -320778.57
+  },
+  {
+    "date": "2026-05-01T00:00:00.000Z",
+    "processedDate": "2026-05-01T00:00:00.000Z",
+    "description": "העברה",
+    "memo": "שכר דירה",
+    "identifier": "362147",
+    "chargedAmount": -735.07,
+    "balance": -321513.64
+  },
+  {
+    "date": "2026-05-03T00:00:00.000Z",
+    "processedDate": "2026-05-03T00:00:00.000Z",
+    "description": "ישראכרט",
+    "memo": "תשלום חודשי",
+    "identifier": "640970",
+    "chargedAmount": -3571.43,
+    "balance": -325085.07
+  },
+  {
+    "date": "2026-05-03T00:00:00.000Z",
+    "processedDate": "2026-05-03T00:00:00.000Z",
+    "description": "הוראת קבע",
+    "memo": "ועד בית",
+    "identifier": "268099",
+    "chargedAmount": -465.18,
+    "balance": -325550.25
+  },
+  {
+    "date": "2026-05-05T00:00:00.000Z",
+    "processedDate": "2026-05-05T00:00:00.000Z",
+    "description": "ישראכרט",
+    "memo": "תשלום חודשי",
+    "identifier": "332823",
+    "chargedAmount": -4734.75,
+    "balance": -330285.0
+  },
+  {
+    "date": "2026-05-06T00:00:00.000Z",
+    "processedDate": "2026-05-06T00:00:00.000Z",
+    "description": "משכנתא",
+    "memo": "בנק הפועלים",
+    "identifier": "626392",
+    "chargedAmount": -313.62,
+    "balance": -330598.62
+  },
+  {
+    "date": "2026-05-06T00:00:00.000Z",
+    "processedDate": "2026-05-06T00:00:00.000Z",
+    "description": "משכנתא",
+    "memo": "בנק הפועלים",
+    "identifier": "493124",
+    "chargedAmount": -4972.9,
+    "balance": -335571.52
+  },
+  {
+    "date": "2026-05-10T00:00:00.000Z",
+    "processedDate": "2026-05-10T00:00:00.000Z",
+    "description": "כאל",
+    "memo": "תשלום חודשי",
+    "identifier": "970068",
+    "chargedAmount": -239.6,
+    "balance": -335811.12
+  },
+  {
+    "date": "2026-05-10T00:00:00.000Z",
+    "processedDate": "2026-05-10T00:00:00.000Z",
+    "description": "כאל",
+    "memo": "תשלום חודשי",
+    "identifier": "591897",
+    "chargedAmount": -3806.26,
+    "balance": -339617.38
+  },
+  {
+    "date": "2026-05-11T00:00:00.000Z",
+    "processedDate": "2026-05-11T00:00:00.000Z",
+    "description": "ישראכרט",
+    "memo": "תשלום חודשי",
+    "identifier": "975522",
+    "chargedAmount": -1316.82,
+    "balance": -340934.2
+  },
+  {
+    "date": "2026-05-13T00:00:00.000Z",
+    "processedDate": "2026-05-13T00:00:00.000Z",
+    "description": "ישראכרט",
+    "memo": "תשלום חודשי",
+    "identifier": "349183",
+    "chargedAmount": -3892.05,
+    "balance": -344826.25
+  },
+  {
+    "date": "2026-05-13T00:00:00.000Z",
+    "processedDate": "2026-05-13T00:00:00.000Z",
+    "description": "ישראכרט",
+    "memo": "תשלום חודשי",
+    "identifier": "769989",
+    "chargedAmount": -1230.28,
+    "balance": -346056.53
+  },
+  {
+    "date": "2026-05-13T00:00:00.000Z",
+    "processedDate": "2026-05-13T00:00:00.000Z",
+    "description": "משכנתא",
+    "memo": "בנק הפועלים",
+    "identifier": "977330",
+    "chargedAmount": -360.9,
+    "balance": -346417.43
+  },
+  {
+    "date": "2026-05-14T00:00:00.000Z",
+    "processedDate": "2026-05-14T00:00:00.000Z",
+    "description": "הפקדה",
+    "memo": "קרן השתלמות",
+    "identifier": "353690",
+    "chargedAmount": -2601.11,
+    "balance": -349018.54
+  },
+  {
+    "date": "2026-05-14T00:00:00.000Z",
+    "processedDate": "2026-05-14T00:00:00.000Z",
+    "description": "הוראת קבע",
+    "memo": "ועד בית",
+    "identifier": "744674",
+    "chargedAmount": -2174.73,
+    "balance": -351193.27
+  },
+  {
+    "date": "2026-05-14T00:00:00.000Z",
+    "processedDate": "2026-05-14T00:00:00.000Z",
+    "description": "העברה",
+    "memo": "שכר דירה",
+    "identifier": "796643",
+    "chargedAmount": -2112.01,
+    "balance": -353305.28
+  },
+  {
+    "date": "2026-05-15T00:00:00.000Z",
+    "processedDate": "2026-05-15T00:00:00.000Z",
+    "description": "ישראכרט",
+    "memo": "תשלום חודשי",
+    "identifier": "670511",
+    "chargedAmount": -4769.35,
+    "balance": -358074.63
+  },
+  {
+    "date": "2026-05-15T00:00:00.000Z",
+    "processedDate": "2026-05-15T00:00:00.000Z",
+    "description": "העברה",
+    "memo": "שכר דירה",
+    "identifier": "509420",
+    "chargedAmount": -2793.05,
+    "balance": -360867.68
+  },
+  {
+    "date": "2026-05-15T00:00:00.000Z",
+    "processedDate": "2026-05-15T00:00:00.000Z",
+    "description": "ישראכרט",
+    "memo": "תשלום חודשי",
+    "identifier": "491435",
+    "chargedAmount": -3196.57,
+    "balance": -364064.25
+  }
+]

@@ -1,0 +1,39 @@
+# Credentials (NEVER commit these)
+credentials.json
+start_app.sh
+
+# Data files (contain personal financial data)
+credit_files/
+bank_transactions/
+!bank_transactions/.gitkeep
+data/
+!data/.gitkeep
+
+# Sample data is committed (safe, contains only fake data)
+!sample_data/
+
+# Python
+venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Node
+scrapers/node_modules/
+
+# Logs
+*.log
+scraper_debug.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Environment
+.env

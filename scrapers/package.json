@@ -1,0 +1,11 @@
+{
+  "name": "budget-scrapers",
+  "version": "1.0.0",
+  "description": "Israeli bank scrapers for budget app",
+  "main": "scraper.js",
+  "dependencies": {
+    "israeli-bank-scrapers": "latest",
+    "puppeteer-extra": "^3.3.6",
+    "puppeteer-extra-plugin-stealth": "^2.11.2"
+  }
+}
